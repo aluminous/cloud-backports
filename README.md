@@ -3,7 +3,7 @@
 Container images of older cloud-infrastructure releases that upstream never published, or no
 longer publishes, kept runnable for testing against platforms that still run them.
 
-- **arm64 backports:** images upstream never published for **linux/arm64**, built from the
+- **arm64 backports:** images upstream never published for linux/arm64, built from the
   exact upstream release source with pinned inputs, so old platform versions run natively on
   Apple Silicon and arm64 CI. Each is published under one multi-arch tag: arm64 is built here,
   amd64 is upstream's official image carried over by digest (not rebuilt).
@@ -12,9 +12,9 @@ longer publishes, kept runnable for testing against platforms that still run the
   the old capture run used (`spinnaker-<service>`, linux/amd64), with the source of their
   GPL/LGPL packages. See [Spinnaker 1.25.4 archive](#spinnaker-1254-archive).
 
-**What this is:** reproducible rebuilds of unmodified upstream release source, verified
+This is a set of reproducible rebuilds of unmodified upstream release source, verified
 against pinned hashes, with the upstream licences inside the image.
-**What this is not:** an official release of any upstream project, a fork, or a patched
+It is not an official release of any upstream project, a fork, or a patched
 version. Nothing here is endorsed by the upstream projects. No new features, no security
 fixes: these are old versions, kept runnable for testing against platforms that still run
 them.
